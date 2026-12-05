@@ -4,3 +4,6 @@ data/
 __pycache__/
 komande.txt
 testiranjaKodova.ipynb
+*.jpg
+*.png
+*.pt
